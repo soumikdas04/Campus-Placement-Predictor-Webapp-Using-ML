@@ -12,42 +12,6 @@ This web application uses machine learning algorithms to predict whether a stude
 - Visualize data distributions and relationships
 - Interactive and user-friendly web interface
 
-## Installation
-
-To get started with the project, follow these steps:
-
-1. **Clone the repository:**
-
-   ```sh
-   git clone https://github.com/soumikdas04/Campus-Placement-Predictor-Webapp-Using-ML.git
-   cd college-placement-prediction
-
-2. Make sure you have Anaconda Navigator installed. Create a new environment using the provided environment.yml file:
-   ```sh
-   conda env create -f environment.yml
-   conda activate college-placement-prediction
-
-## Usage
- 1) Start Jupyter Notebook:
-
-Launch Jupyter Notebook to explore the data and models:
-
-```sh
-jupyter notebook
-```
-
-2) Run the Flask app:
-
-Start the Flask web application:
-
-```sh
-python app.py
-```
-
-3) Open the app:
-
-Open your web browser and go to http://127.0.0.1:5000 to interact with the web application.
-
 ## Technologies Used:
 * Programming Languages: Python, JavaScript
 * Web Framework: Flask
